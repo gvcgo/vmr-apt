@@ -5,14 +5,14 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Signed APT repository for vmr
-Date: Sat, 14 Nov 2026 02:05:38 UTC
+Date: Tue, 17 Nov 2026 17:02:42 UTC
 MD5Sum:
- 5271d7ebdc89ba3d8fee3ce5363cf111 2705 main/binary-amd64/Packages
- ccef29c481b492054ced9f550b143254 667 main/binary-amd64/Packages.gz
- e621f63bc4d239d3f42b7c5d5fcc0611 2705 main/binary-arm64/Packages
- e31c73a289f497d88b2f02aef54f2db1 663 main/binary-arm64/Packages.gz
+ 88537297ddee8bd21fd7f6e8400b9316 3246 main/binary-amd64/Packages
+ e6170729e0adc332f325e3dd74dd0219 727 main/binary-amd64/Packages.gz
+ 211d112973658d234072d393357520bc 3246 main/binary-arm64/Packages
+ 010b1fc6fc1844fd103d43929e69890c 729 main/binary-arm64/Packages.gz
 SHA256:
- 905c5d0961d2cdc7256051d12a4ce475704fc86dd00428e40a13a826e2f0e1c0 2705 main/binary-amd64/Packages
- 2b5a7a0e233ca8eb886d7daa1ee22cac179b9cd24330e1e8a33955981717229b 667 main/binary-amd64/Packages.gz
- e0d305d1b300e69a6e138c0059f379f291a811dc20a3f2a9eb67ad56a04e04cd 2705 main/binary-arm64/Packages
- 7b33c3f09ebd6c62c47be8c0f8caec3e1612c9d2f1c213f0d7e9f1556c8fbb62 663 main/binary-arm64/Packages.gz
+ 1a842e560da5405d1267ce4365679837a8506fdaf6dc6bcb1b1d244153be3cae 3246 main/binary-amd64/Packages
+ a7ce7adcbea3ce5e8d64648e53ae2b284d1c41f5ca2d1ea87d78d3c576e332c2 727 main/binary-amd64/Packages.gz
+ 48a3607f454f471759164bef1ebbd875c3a5faec3fe36f3fe75ec66e10fdcec7 3246 main/binary-arm64/Packages
+ 4f947eca673c33982ee5eb2c0bc2ada5cb199358c59ae72c075cef98c68b63d2 729 main/binary-arm64/Packages.gz
