@@ -103,3 +103,18 @@ Filename: pool/main/v/vmr/vmr_0.8.6_arm64.deb
 Size: 6212484
 SHA256: f4bac7a51856a6841d119c92823346975e38b97d22f9924ede7d44b35db7d834
 
+Package: vmr
+Version: 0.8.7
+Architecture: arm64
+Maintainer: gvcgo <gvcgo@users.noreply.github.com>
+Installed-Size: 27552
+Section: utils
+Priority: optional
+Homepage: https://github.com/gvcgo/version-manager
+Description: Cross-platform SDK version manager
+ vmr installs multiple versions of Go, Node.js, Python, JDK, Rust and other
+ SDKs side by side, and switches between them per shell, project or session.
+Filename: pool/main/v/vmr/vmr_0.8.7_arm64.deb
+Size: 6223660
+SHA256: d87c817c7dfbd99daa44edffd0a9010edd0d37701749f668f8dac0bce60761c9
+
