@@ -8,28 +8,28 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Signed APT repository for vmr
-Date: Tue, 08 Dec 2026 17:05:38 UTC
+Date: Fri, 01 Jan 2027 07:43:43 UTC
 MD5Sum:
- 9c4ce6105916c7074133b445326bd9d4 4328 main/binary-amd64/Packages
- 518d4bdc56d5e07e3df9844a38617551 855 main/binary-amd64/Packages.gz
- bbb331f9f2715fde552f243b2d3a4404 4328 main/binary-arm64/Packages
- 8ce3ec0f2fff71aaad8917a55bfb2911 849 main/binary-arm64/Packages.gz
+ ab5590f1a05534d3f9f944b17ea9ee9d 4869 main/binary-amd64/Packages
+ 8dc5474f5a782612d6aead89ac053923 917 main/binary-amd64/Packages.gz
+ 39d84c114f1c53de8400027dc9a92a9b 4869 main/binary-arm64/Packages
+ 597e14e63bca811d19695f3e6724ff2d 911 main/binary-arm64/Packages.gz
 SHA256:
- 860a290eaedab037a913ecacbe4eb6b2c25130c6d62ff63371df4b107d84e90c 4328 main/binary-amd64/Packages
- b7c6105ec7df4c9c4f1c2997712d8f036038a1473a6cbd6c97a11fdbdd1c6cdd 855 main/binary-amd64/Packages.gz
- 8a833ae8fd655ebca93e380885e2ba98d37703b80e9c6d2a44fe0b6a538a057e 4328 main/binary-arm64/Packages
- 340445984d8b16b936514e3bb0fafc84ab67526ea787ebc04cc7e53a9cba33dd 849 main/binary-arm64/Packages.gz
+ bdd5e7b39d81cd3d20907e8adaaded7c2f8bef635c36e86bcf01f26aa7eee9b3 4869 main/binary-amd64/Packages
+ 6db3f98d8290c93bf03ee03b09290caafc1eda090890cb7c4b471496a2ff4949 917 main/binary-amd64/Packages.gz
+ e3af275e688135f14c0aad83cf68006049d6e0e93b53d91cf858ff66b1201433 4869 main/binary-arm64/Packages
+ 0d9f29a9d63332a37586f54341112954c55f193b16d0bf787defcf747366e7b1 911 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEEw4fprlyTYkjURoaMROWgMjVF6FgFAmsYOOIACgkQROWgMjVF
-6Fjf9gwAtzSp9iuPS9SsRFXBCa/R0TiFUy9Ak/2OHwREfkJtn4Qa88Ee0qHUinOY
-TcMSSonIrA/3AFHd41NrFmYDDJObyov7QD4AhwFQ8oqGA2rlVMxEwXw5VPlSC/8b
-QFDb2WNKwCC9OBBUBQX9Lfm4qrqdcdJREdEX1GrFSgi/aubq5iDw0itpeAYud32d
-leYyla20ZaJ8ejPwmVxU+6s+gs6wdDEz95nUIIsqBt/C8aFj/jX0jqn28zdiY6QA
-6Pjj8dwNYSIMEVpJOkjOG8wfIJQAh/s605NCkXK/x1vHgzjo0fI66dUaqUtQJLOp
-BSJNLXDFR48y4q2NLOQSz7CLJP9MZwrUq4sOwMEEQy5j17DC/vklyRRXVKFV/rHn
-nmr4r5MKPyQrB0t9KOQaZ1VZMdSQBKy+x4uPnnEFwOw5XJegN8ig/klkI9fHkZdm
-f6NYeMBhcOytRxcRPlTQEfEOlfNodJOD/2iQttiZ5zucF+LJ1B1EM+KocLlDqlCb
-INI/YIKN
-=pP5D
+iQGzBAEBCAAdFiEEw4fprlyTYkjURoaMROWgMjVF6FgFAms3WS8ACgkQROWgMjVF
+6FgeZgwAkC9fM+wwijr+dzGKbAqXT2M3EjcyjLvn0AZ9k8X3qQ96MS6ZvKxzfCDx
+JVZlC6xsZ1szmeirBCWWSn2i63bCE3jzSxMYb6YhLdEUBK8zilGqE/XqvuqTu0rG
+dGbs94wfSZ4OdumIe0glgmPl/fVqgnV8eRx/YK/4Mocxg6Vv1ULjuLNBvQh44GMC
+u9U1RsIa5AiOIKwy+UwqRx8r3U53pgGaLD01z/aIRdVUDCF7A74a5OiizcyygYiU
+99yLpmywvqA/ghcHXPn75q5wPjqcaHOgDysbG0SA/xmFwY5D0/a1dFxP/qO2b8Tf
+rwE3Ue+STOcFxf9jjfPtOw4ptGGm5oU7ULvM9HcPbg6IoGIHWzf3EMG37c6U3pxC
+SAqew0fDQPYypzL3ciJ08orm39Q2rAkhE+PLaPamhpBLDYfQSWECbSO8cLPrfkLI
+u5aNE09+o1PX+ajiqk16um5za4YNm+8rOUOJi72MArv6kcNQq1jewYdOC2kCuSdb
+84toWhsW
+=3+3l
 -----END PGP SIGNATURE-----
